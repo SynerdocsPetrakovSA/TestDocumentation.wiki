@@ -1,2 +1,2 @@
-Home
-[1](https://github.com/SynerdocsPetrakovSA/TestDocumentation/wiki)
+* Home
+* [1](https://github.com/SynerdocsPetrakovSA/TestDocumentation/wiki)
